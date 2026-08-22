@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <div class="m-16 border-2 border-green-200 border-l-8 border-l-green-500 rounded-2xl p-4 w-[900px]">
+        <div class="flex justify-between">
+            <p id="head">What exactly is HARAI ONE ?</p>
+            <i id="icon" class="fa-solid fa-circle-plus text-2xl transition-transform duration-500 origin-center cursor-pointer"></i>
+        </div>
+        
+        <p id="para" class="max-h-0 opacity-0 overflow-hidden transition-all duration-1000 ease-in-out">
+            HARAI ONE is a comprehensive Healthcare ERP platform designed specifically for diagnostic centers, clinics,
+            and hospitals. It digitizes patient records, automates lab workflows, manages multi-branch operations, and
+            ensures ABDM compliance, all from a single unified dashboard.
+        </p>
+    </div> 
+    
+    <script>
+        const para = document.getElementById('para');
+        const icon = document.getElementById('icon'); 
+        const head = document.getElementById('head');
+
+        icon.addEventListener("click", () => {
+            para.classList.add("max-h-[200px]", "opacity-100");
+            icon.style.rotate = "45deg";
+            head.style.color = "green";
+        });
+        
+        icon.addEventListener("dblclick", () => {
+            para.classList.remove("max-h-[200px]", "opacity-100");
+            icon.style.rotate = "0deg";
+            head.style.color = "black";
+
+        });
+    </script>
+</body>
+
+</html>

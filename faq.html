@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        a {
+            margin-left: 50px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+
+        .faq-question {
+            /* padding: 20px; */
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            position: relative;
+            padding-right: 50px;
+            margin-left: 20px;
+        }
+
+
+        /* Answer */
+        .faq .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            padding: 0 20px;
+            margin-left: 30px;
+            color: #666;
+            line-height: 1.6;
+            transition: 0.3s ease;
+        }
+
+        .faq.active .faq-answer {
+            max-height: 200px;
+            overflow: hidden;
+            padding: 0 20px;
+            color: #666;
+            line-height: 1.6;
+            transition: 0.3s ease;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="faq-section">
+
+        <div class="faq-title">
+            Frequently Asked Questions
+        </div>
+
+        <div class="faq">
+            <div for="faq4" class="faq4">
+                <a> Heading1 </a>
+                <a class="faq-question">+</a>
+            </div>
+            <div class="faq-answer">
+                BookShelf is an online book reading platform where users
+                can search for books and read them online.
+            </div>
+        </div>
+
+        <div class="faq">
+            <div for="faq4" class="faq4">
+                <a> Heading2 </a>
+                <a class="faq-question">+</a>
+            </div>
+            <div class="faq-answer">
+                Search for the book you want and click on the Read button
+                to start reading.
+            </div>
+        </div>
+
+        <div class="faq">
+            <div for="faq4" class="faq4">
+                <a> Heading3 </a>
+                <a class="faq-question">+</a>
+            </div>
+
+            <div class="faq-answer">
+                You can browse available books without an account.
+                Some features may require you to create an account.
+            </div>
+        </div>
+
+        <div class="faq">
+            <div for="faq4" class="faq4">
+                <a> Heading4 </a>
+                <a class="faq-question">+</a>
+            </div>
+            <div class="faq-answer">
+                Yes, registered users can add books to their wishlist
+                and access them later.
+            </div>
+        </div>
+
+        <div class="faq">
+            <div for="faq4" class="faq4">
+                <a> Heading5 </a>
+                <a class="faq-question">+</a>
+            </div>
+            <div class="faq-answer">
+                Yes, BookShelf provides free access to its available
+                online reading content.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const faq = document.querySelectorAll('.faq');
+        const faqQue = document.querySelectorAll('.faq-question');
+
+        faqQue.forEach((item) => {
+            item.addEventListener("click", () => {
+                const parent = item.parentElement.parentElement;
+                console.log("parentElement", parent);
+
+                faq.forEach((data, index) => {
+                    console.log("data", data, index);
+                    if (data === parent) {
+                        data.classList.toggle("active");
+                    } else {
+                        data.classList.remove("active");
+                        data.classList.add("faq-answer");
+                    }
+                })
+            })
+        })
+    </script>
+
+</body>
+
+</html>
