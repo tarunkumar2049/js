@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EverGreen</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- <script src="script.js"></script> -->
+    <style>
+        .parentDiv .para {
+            opacity: 100%;
+            height: 100%;
+        }
+
+        .parentDiv.active .para {
+            max-height: 0;
+            opacity: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="flex flex-row text-white justify-between m-6 mx-16 w-[1450px] fixed z-10">
+        <h1> <a class="flex p-4 text-4xl" href="#">EverGreen</a> </h1>
+        <div class="flex bg-gray-200/50 rounded-3xl items-center ">
+            <a href="#" class="p-4 px-6">Home</a>
+            <a href="#" class="p-4 px-6">About Us</a>
+            <a href="#" class="p-4 px-6">Property List</a>
+            <a href="#" class="p-4 px-6">Contact Us</a>
+        </div>
+
+       
+        <div>
+            <a href="#" class="flex p-4 mr-4 bg-green-400 rounded-3xl px-8">Sign Up</a>
+        </div>
+    </nav>
+    <div class="flex flex-col">
+        <img src="images-first.jpg" class="w-full" />
+        <div class="absolute mt-[400px] mx-16">
+
+            <a href="#" class="bg-white p-2 px-4 rounded-2xl">House</a>
+            <a href="#" class="bg-white p-2 px-4 rounded-2xl">Apartment</a>
+            <a href="#" class="bg-white p-2 px-4 rounded-2xl">Residential</a>
+            <div class="flex">
+                <div>
+                    <h1 class="text-white text-6xl">Build Your Future, One Property at a Time. </h1>
+                </div>
+                <div class="text-white mt-8">
+                    <pre>
+                        Own Your World, One Property at a Time. Own Your
+                        World. One Property at a Time. Own Your World, One
+                        Property at a Time. Own Your World, One Property at a
+                        Time.
+                    </pre>
+                </div>
+            </div>
+            <div class="bg-white rounded-2xl p-4">
+                <form>
+                    <h1 class="text-2xl ml-4 mr-4">Find the best place</h1>
+                    <br>
+                    <div class="flex flex-row gap-16 ml-4">
+                        <span class="flex flex-col">
+                            <label>Looking for</label>
+                            <input class="bg-gray-200 w-72 p-2 rounded-xl mt-4" type="text" placeholder="Enter type">
+                        </span>
+                        <span class="flex flex-col">
+                            <label>Price</label>
+                            <input class="bg-gray-200 w-72 p-2 rounded-xl mt-4" type="number" placeholder="Price">
+                        </span>
+                        <span class="flex flex-col">
+                            <label>Locations</label>
+                            <select class="bg-gray-200 w-72 p-2 rounded-xl mt-4">
+                                <option>Locations</option>
+                                <option value="Delhi">Delhi</option>
+                                <option value="Punjab">Punjab</option>
+                                <option value="Uttar Pradesh">Uttar Pradesh </option>
+                                <option value="Mumbai">Mumbai</option>
+                                <option value="Tamil Nadu">Tamil Nadu</option>
+                            </select>
+                        </span>
+                        <span class="flex flex-col">
+                            <label>Number of rooms</label>
+                            <select class="bg-gray-200 w-72 p-2 rounded-xl mt-4">
+                                <option>2 Bed rooms</option>
+                                <option>3 Bed rooms</option>
+                                <option>4 Bed rooms</option>
+                                <option>5 and more </option>
+                            </select>
+                        </span>
+                    </div>
+                    <br>
+                    <div class="flex justify-between m-4">
+                        <span class="flex gap-3">
+                            <label class="text-xl">Filter : </label>
+                            <button class="border-2 rounded-3xl px-4 py-1">City</button>
+                            <button class="border-2 rounded-3xl px-4 py-1">House</button>
+                            <button class="border-2 rounded-3xl px-4 py-1">Residential</button>
+                            <button class="border-2 rounded-3xl px-4 py-1">Apartment</button>
+                        </span>
+                        <button class="text-white bg-black rounded-3xl p-2">Search Properties</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div>
+        <div class="flex flex-row">
+            <h1 class="text-5xl m-16 w-[750px]">Your primary home might begin to feel left out.</h1>
+            <span>
+                <pre class="text-sm m-16">
+                Each listing offers unique features,
+                exceptional quality, and prime
+                locations
+            </pre>
+        </div>
+    </div>
+    <div id="banner1" class="flex flex-row m-12 gap-8 hidden">
+        <div class="h-[500px] w-[720px] overflow-hidden rounded-3xl">
+            <img id="img1" class="w-full h-full object-cover" src="home-page-banner-w1600.webp">
+        </div>
+        <div class="flex flex-col gap-8">
+            <div class="flex flex-row gap-8">
+                <div class="flex flex-col items-center w-80 bg-gray-200 p-10 rounded-3xl">
+                    <h1 class="text-4xl text-center">Big things can happen in small spaces. </h1>
+                    <p class="text-center mt-8 text-xl">
+                        With thoughtful design and
+                        smart organization, you can
+                        maximize every inch, making
+                        room for creativity
+                    </p>
+                    <a href="#" class="mt-4 bg-white border-2 border-gray-300 rounded-3xl px-3 py-1">Details</a>
+                </div>
+                <div class="mt-12 flex flex-col bg-gray-200 rounded-3xl w-80">
+                    <div class="overflow-hidden rounded-3xl m-2 h-48 ">
+                        <img class="object-cover w-full h-full" src="images (2).jpg">
+                    </div>
+                    <span class="flex flex-col items-center gap-2 mt-12">
+                        <p class="text-2xl">Pricing Starts at $256</p>
+                        <a href="#" class="bg-black rounded-3xl text-white py-2 px-3 mt-2"> Explore Properties</a>
+                    </span>
+                </div>
+            </div>
+            <div class="flex flex-row justify-between">
+                <span class="w-96">
+                    <p>
+                        Whether it's creating a cozy corner for relaxation or
+                        transforming a small area into a workspace
+                    </p>
+                </span>
+
+            </div>
+        </div>
+    </div>
+    <div id="banner2" class="flex flex-row m-12 gap-8 ">
+        <div class="h-[500px] w-[720px] overflow-hidden rounded-3xl">
+            <img id="img1" class="w-full h-full object-cover" src="images.jpg">
+        </div>
+        <div class="flex flex-col gap-8">
+            <div class="flex flex-row gap-8">
+                <div class="flex flex-col items-center w-80 bg-gray-200 p-10 rounded-3xl">
+                    <h1 class="text-4xl text-center">Big things can happen in small spaces. </h1>
+                    <p class="text-center mt-8 text-xl">
+                        With thoughtful design and
+                        smart organization, you can
+                        maximize every inch, making
+                        room for creativity
+                    </p>
+                    <a href="#" class="mt-4 bg-white border-2 border-gray-300 rounded-3xl px-3 py-1">Details</a>
+                </div>
+                <div class="mt-12 flex flex-col bg-gray-200 rounded-3xl w-80">
+                    <div class="overflow-hidden rounded-3xl m-2 h-48 ">
+                        <img class="object-cover w-full h-full" src="images (3).jpg">
+                    </div>
+                    <span class="flex flex-col items-center gap-2 mt-12">
+                        <p class="text-2xl">Pricing Starts at $590</p>
+                        <a href="#" class="bg-black rounded-3xl text-white py-2 px-3 mt-2"> Explore Properties</a>
+                    </span>
+                </div>
+            </div>
+            <div class="flex flex-row justify-between">
+                <span class="w-96">
+                    <p>
+                        Whether it's creating a cozy corner for relaxation or
+                        transforming a small area into a workspace
+                    </p>
+                </span>
+
+            </div>
+        </div>
+    </div>
+    <div id="banner3" class="flex flex-row m-12 gap-8 hidden">
+        <div class="h-[500px] w-[720px] overflow-hidden rounded-3xl">
+            <img id="img1" class="w-full h-full object-cover"
+                src="SuCasaDesign-Modern-9335be77ca0446c7883c5cf8d974e47c.jpg">
+        </div>
+        <div class="flex flex-col gap-8">
+            <div class="flex flex-row gap-8">
+                <div class="flex flex-col items-center w-80 bg-gray-200 p-10 rounded-3xl">
+                    <h1 class="text-4xl text-center">Big things can happen in small spaces. </h1>
+                    <p class="text-center mt-8 text-xl">
+                        With thoughtful design and
+                        smart organization, you can
+                        maximize every inch, making
+                        room for creativity
+                    </p>
+                    <a href="#" class="mt-4 bg-white border-2 border-gray-300 rounded-3xl px-3 py-1">Details</a>
+                </div>
+                <div class="mt-12 flex flex-col bg-gray-200 rounded-3xl w-80">
+                    <div class="overflow-hidden rounded-3xl m-2 h-48 ">
+                        <img class="object-cover w-full h-full" src="images (1).jpg">
+                    </div>
+                    <span class="flex flex-col items-center gap-2 mt-12">
+                        <p class="text-2xl">Pricing Starts at $756</p>
+                        <a href="#" class="bg-black rounded-3xl text-white py-2 px-3 mt-2"> Explore Properties</a>
+                    </span>
+                </div>
+            </div>
+            <div class="flex flex-row justify-between">
+                <span class="w-96">
+                    <p>
+                        Whether it's creating a cozy corner for relaxation or
+                        transforming a small area into a workspace
+                    </p>
+                </span>
+
+            </div>
+        </div>
+    </div>
+    <span class="absolute ml-[1400px] -mt-24">
+        <i id="prev2" class="fa-solid fa-circle-arrow-left text-3xl"></i>
+        <i id="next2" class="fa-solid fa-circle-arrow-right text-3xl"></i>
+    </span>
+    <div class="flex justify-between m-12">
+        <span>
+            <h1 class="text-6xl">100%</h1>
+            <p class="text-xl">Satisfaction Clients</p>
+        </span>
+        <div class="bg-gray-500 w-1 rounded"> </div>
+        <span>
+            <h1 class="text-6xl">500+</h1>
+            <p class="text-xl">Property sells</p>
+        </span>
+        <div class="bg-gray-500 w-1 rounded"> </div>
+        <span>
+            <h1 class="text-6xl">150+</h1>
+            <p class="text-xl">Countries & Cities</p>
+        </span>
+        <div class="bg-gray-500 w-1 rounded"> </div>
+        <span>
+            <h1 class="text-6xl">200+</h1>
+            <p class="text-xl">Positive reviews</p>
+        </span>
+    </div>
+    <div class="flex p-12 gap-16 bg-gray-200">
+        <img class="rounded-3xl" src="Screenshot 2026-08-08 122902.png" />
+        <div class="flex flex-col m-16 gap-6">
+            <h1 class="text-5xl">Discover Properties with the Best Value</h1>
+            <p>From minimalist interiors to compact solutions, small spaces inspire big ideas, proving that you don't
+                need much room</p>
+            <a href="https://www.google.com/maps/" class="text-white bg-black rounded-3xl p-2 w-52">Find Nearest
+                Properties
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+    <div class="flex m-12 justify-between">
+        <div>
+            <h1 class="text-5xl">Explore our premier houses</h1>
+            <p class="text-xl mt-4">Each listing offers unique features, exceptional quality, and prime locations,
+                ensuring an exclusive
+                living experience
+            </p>
+        </div>
+        <div>
+            <a href="#" class="text-white bg-black rounded-3xl p-2 w-52">See All Properties
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+    <div class="flex m-12 gap-6 flex-wrap">
+        <div>
+            <span class="flex overflow-hidden rounded-3xl w-[455px] h-[400px]">
+                <img src="images-first.jpg" class="w-full h-full object-cover" alt="image">
+            </span>
+            <span class="flex mt-4 gap-2">
+                <i class="fa-solid fa-bed"></i>
+                <p>5 Bedrooms</p>
+                <i class="fa-solid fa-bath"></i>
+                <p>2 Bathroom</p>
+            </span>
+            <p class="text-3xl">The Pinnacle at Highland Park</p>
+            <p class="text-2xl">$3,56798.00</p>
+            <p class="text-gray-500"> 123 Maple Street, New York</p>
+        </div>
+        <div>
+            <span class="flex overflow-hidden rounded-3xl w-[455px] h-[400px]">
+                <img src="images-second.jpg" class="w-full h-full object-cover" alt="image">
+            </span>
+            <span class="flex mt-4 gap-2">
+                <i class="fa-solid fa-bed"></i>
+                <p>5 Bedrooms</p>
+                <i class="fa-solid fa-bath"></i>
+                <p>2 Bathroom</p>
+            </span>
+            <p class="text-3xl">The Pinnacle at Highland Park</p>
+            <p class="text-2xl">$3,56798.00</p>
+            <p class="text-gray-500"> 123 Maple Street, New York</p>
+        </div>
+        <div>
+            <span class="flex overflow-hidden rounded-3xl w-[455px] h-[400px]">
+                <img src="images-third.jpg" class="w-full h-full object-cover" alt="image">
+            </span>
+            <span class="flex mt-4 gap-2">
+                <i class="fa-solid fa-bed"></i>
+                <p>5 Bedrooms</p>
+                <i class="fa-solid fa-bath"></i>
+                <p>2 Bathroom</p>
+            </span>
+            <p class="text-3xl">The Pinnacle at Highland Park</p>
+            <p class="text-2xl">$3,56798.00</p>
+            <p class="text-gray-500"> 123 Maple Street, New York</p>
+        </div>
+        <div>
+            <span class="flex overflow-hidden rounded-3xl w-[455px] h-[400px]">
+                <img src="images-forth.jpg" class="w-full h-full object-cover" alt="image">
+            </span>
+            <span class="flex mt-4 gap-2">
+                <i class="fa-solid fa-bed"></i>
+                <p>5 Bedrooms</p>
+                <i class="fa-solid fa-bath"></i>
+                <p>2 Bathroom</p>
+            </span>
+            <p class="text-3xl">The Pinnacle at Highland Park</p>
+            <p class="text-2xl">$3,56798.00</p>
+            <p class="text-gray-500"> 123 Maple Street, New York</p>
+        </div>
+        <div>
+            <span class="flex overflow-hidden rounded-3xl w-[455px] h-[400px]">
+                <img src="images-fifth.jpg" class="w-full h-full object-cover" alt="image">
+            </span>
+            <span class="flex mt-4 gap-2">
+                <i class="fa-solid fa-bed"></i>
+                <p>5 Bedrooms</p>
+                <i class="fa-solid fa-bath"></i>
+                <p>2 Bathroom</p>
+            </span>
+            <p class="text-3xl">The Pinnacle at Highland Park</p>
+            <p class="text-2xl">$3,56798.00</p>
+            <p class="text-gray-500"> 123 Maple Street, New York</p>
+        </div>
+        <div>
+            <span class="flex overflow-hidden rounded-3xl w-[455px] h-[400px]">
+                <img src="images-sixth.jpg" class="w-full h-full object-cover" alt="image">
+            </span>
+            <span class="flex mt-4 gap-2">
+                <i class="fa-solid fa-bed"></i>
+                <p>5 Bedrooms</p>
+                <i class="fa-solid fa-bath"></i>
+                <p>2 Bathroom</p>
+            </span>
+            <p class="text-3xl">The Pinnacle at Highland Park</p>
+            <p class="text-2xl">$3,56798.00</p>
+            <p class="text-gray-500"> 123 Maple Street, New York</p>
+        </div>
+    </div>
+    <div class="flex m-12 justify-between">
+        <span class="text-5xl">
+            <h1>Frequently asked questions</h1>
+        </span>
+        <span>
+            <pre>
+                Our experts guide you in making informed investment decisions
+                based on market insights. We offer residential, commercial, and
+                luxury properties tailored to different preferences and budgets.
+            </pre>
+        </span>
+    </div>
+    <div class="flex m-12 flex-col gap-2">
+        <div class="parentDiv flex-row border-2 rounded-xl px-2 border-gray-300">
+            <div class="head flex justify-between my-4">
+                <p class=" text-3xl">What type of properties do you sell?</p>
+                <i class="icon text-xl fa-solid fa-chevron-down"></i>
+            </div>
+
+            <p class="para overflow-hidden transition-all duration-1000 ease-in">
+                We specialize in residential, commercial, and luxury properties, offering a wide range of options to
+                suit every buyer's needs and preferences. We connect you with trusted lenders offering competitive
+                mortgage options and financial advice. We arrange private showings for you to visit and evaluate properties before making a
+                decision. Properties range across different price points, catering to various budgets and investment
+                goals.
+            </p>
+        </div>
+        <div class="parentDiv flex-row border-2 rounded-xl px-2 border-gray-300">
+            <div class="head flex justify-between my-4">
+                <p class=" text-3xl">How do I know if a property is a good investment?</p>
+                <i class="icon text-xl fa-solid fa-chevron-down"></i>
+            </div>
+
+            <p class="para overflow-hidden transition-all duration-1000 ease-in">
+                A good property investment depends on factors such as location, property condition, market trends,
+                rental potential, and future development. We help you evaluate these factors, compare similar
+                properties, and understand potential returns so you can make a confident investment decision. goals.
+            </p>
+        </div>
+        <!-- <div class="flex-row border-2 rounded-xl px-2 border-gray-300">
+            <div class="flex justify-between my-4">
+                <p id="head" class="head text-3xl">Do I need to hire a real estate agent?</p>
+                <i id="icon" class="text-xl fa-solid fa-chevron-down"></i>
+            </div>
+
+            <p id="para" class="max-h-0 opacity-0 overflow-hidden transition-all duration-1000 ease-in">
+                While hiring a real estate agent is not always required, an experienced agent can make the process
+                easier by helping you find suitable properties, negotiate prices, handle paperwork, and understand the
+                buying process. Our team provides professional guidance throughout the entire process.
+            </p>
+        </div>
+        <div class="flex-row border-2 rounded-xl px-2 border-gray-300">
+            <div class="flex justify-between my-4">
+                <p id="head" class="head text-3xl">What's the process for buying a property?</p>
+                <i id="icon" class="text-xl fa-solid fa-chevron-down"></i>
+            </div>
+
+            <p id="para" class="max-h-0 opacity-0 overflow-hidden transition-all duration-1000 ease-in">
+                The process typically starts with identifying your requirements and budget, followed by property search
+                and viewings. Once you select a property, we help with making an offer, negotiating the price, arranging
+                financing if needed, completing inspections and legal checks, and finally completing the paperwork and
+                closing the purchase.
+            </p>
+        </div>
+        <div class="flex-row border-2 rounded-xl px-2 border-gray-300">
+            <div class="flex justify-between my-4">
+                <p id="head" class="head text-3xl">What type of properties do you sell?</p>
+                <i id="icon" class="text-xl fa-solid fa-chevron-down"></i>
+            </div>
+
+            <p id="para" class="max-h-0 opacity-0 overflow-hidden transition-all duration-1000 ease-in">
+                We specialize in residential, commercial, and luxury properties, offering a wide range of options to
+                suit every buyer's needs and preferences. We connect you with trusted lenders offering competitive
+                mortgage options
+                and financial advice. We arrange private showings for you to visit and evaluate properties before making
+                a
+                decision. Properties range across different price points, catering to various budgets and investment
+                goals.
+            </p>
+        </div>
+        <div class="flex-row border-2 rounded-xl px-2 border-gray-300">
+            <div class="flex justify-between my-4">
+                <p id="head" class="head text-3xl">Can I tour a property before purchasing?</p>
+                <i id="icon" class="text-xl fa-solid fa-chevron-down"></i>
+            </div>
+
+            <p id="para" class="max-h-0 opacity-0 overflow-hidden transition-all duration-1000 ease-in">
+                Yes, absolutely. We arrange private property tours so you can personally inspect the property, evaluate
+                its condition and features, and ask questions before making a purchase decision. Tours can be scheduled
+                at a convenient time based on property availability.
+            </p>
+        </div> -->
+    </div>
+    <div class="flex m-12 text-5xl">
+        <h1>What our clients say about us</h1>
+    </div>
+    <div class="flex flex-row m-12 justify-between items-center">
+        <i id="prev" class="fa-solid fa-circle-arrow-left text-4xl"></i>
+        <div class="flex gap-16 mx-16 justify-center">
+            <span class="overflow-hidden h-[450px] w-[450px]">
+                <img src="Screenshot.png" class="rounded-3xl w-full h-full object-cover" />
+            </span>
+            <span class="bg-gray-200 w-1/2 p-16 rounded-3xl">
+                <p class="text-4xl text-gray-700">
+                    Working with this team was a pleasure.
+                    They understood our vision and helped
+                    us find a property that exceeded our
+                    expectations. We couldn't have done it
+                    without them!
+                </p>
+                <p class="text-2xl mt-4"> Sajibur Rahman </p>
+                <p> UI UX Designer </p>
+            </span>
+        </div>
+        <div class="flex gap-16 mx-16 justify-center hidden">
+            <span class="overflow-hidden h-[450px] w-[450px]">
+                <img src="Screenshot1.png" class="rounded-3xl w-full h-full object-cover" />
+            </span>
+            <span class="bg-gray-200 w-1/2 p-16 rounded-3xl">
+                <p class="text-4xl text-gray-700">
+                    Working with this team was a pleasure.
+                    They understood our vision and helped
+                    us find a property that exceeded our
+                    expectations. We couldn't have done it
+                    without them!
+                </p>
+                <p class="text-2xl mt-4"> Sajibur Rahman </p>
+                <p> UI UX Designer </p>
+            </span>
+        </div>
+        <div class="flex gap-16 mx-16 justify-center hidden">
+            <span class="overflow-hidden h-[450px] w-[450px]">
+                <img src="Screenshot2.png" class="rounded-3xl w-full h-full object-cover" />
+            </span>
+            <span class="bg-gray-200 w-1/2 p-16 rounded-3xl">
+                <p class="text-4xl text-gray-700">
+                    Working with this team was a pleasure.
+                    They understood our vision and helped
+                    us find a property that exceeded our
+                    expectations. We couldn't have done it
+                    without them!
+                </p>
+                <p class="text-2xl mt-4"> Sajibur Rahman </p>
+                <p> UI UX Designer </p>
+            </span>
+        </div>
+        <div class="flex gap-16 mx-16 justify-center hidden">
+            <span class="overflow-hidden h-[450px] w-[450px]">
+                <img src="Screenshot3.png" class="rounded-3xl w-full h-full object-cover" />
+            </span>
+            <span class="bg-gray-200 w-1/2 p-16 rounded-3xl">
+                <p class="text-4xl text-gray-700">
+                    Working with this team was a pleasure.
+                    They understood our vision and helped
+                    us find a property that exceeded our
+                    expectations. We couldn't have done it
+                    without them!
+                </p>
+                <p class="text-2xl mt-4"> Sajibur Rahman </p>
+                <p> UI UX Designer </p>
+            </span>
+        </div>
+        <i id="next" class="fa-solid fa-circle-arrow-right text-4xl"></i>
+
+    </div>
+    <div class="flex flex-col mt-16 overflow-hidden h-[450px]">
+        <img class="object-cover h-full w-full" src="images.jpg" />
+        <div class="h-[450px] w-full bg-black/50 absolute flex-col flex justify-center items-center">
+            <p class="text-6xl text-white mx-96 text-center"> Ready to Make Your Dream Property a Reality?</p>
+            <p class="text-2xl text-white mt-4">Explore a curated selection of properties that align with your vision
+                and goals. </p>
+            <a href="#" class="text-black mt-4 bg-white py-4 px-5 rounded-3xl">Get Started
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+        </div>
+    </div>
+    <div class="flex justify-between m-12 gap-16">
+        <span class="text-6xl">
+            <h1> Discover Nature's <span class="text-gray-600">Wonders with Expert Guidance</span></h1>
+        </span>
+        <span class="text-2xl">
+            <p>12345,Gazipur, Dhaka, Road, Bangladesh.</p>
+            <p>(+1)839-849-8483</p>
+        </span>
+    </div>
+    <div class="flex border-t-2 border-b-2 border-gray-500  py-8 justify-between">
+        <span class="text-xl ml-12 gap-4 flex">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Properties</a>
+            <a href="#">Services</a>
+        </span>
+        <a href="#" class="text-3xl">EverGreen</a>
+        <span class="text-xl mr-12 gap-4 flex">
+            <a href="#">Gallery</a>
+            <a href="#">FAQ</a>
+            <a href="#">Pricing</a>
+            <a href="#">Contact</a>
+        </span>
+    </div>
+    <div class="flex justify-between items-end mx-12 h-24 mb-8 text-xl">
+        <p>2025 EverGreen. All rights reserved.</p>
+        <p class="text-gray-500">Term & Conditions | Privacy Policy</p>
+    </div>
+
+    <button class="btn1">HEAD</button>
+    <button class="btn2">PARA</button>
+
+
+    <script>
+
+        const prev2 = document.getElementById('prev2');
+        const next2 = document.getElementById('next2');
+        const banner1 = document.getElementById('banner1');
+        const banner2 = document.getElementById('banner2');
+        const banner3 = document.getElementById('banner3');
+
+        next2.addEventListener("click", () => {
+            if (banner1.style.display == "flex") {
+                next2.addEventListener("click", () => {
+                    banner1.style.display = "none";
+                    banner3.style.display = "flex";
+                })
+            } else {
+                banner2.style.display = "none";
+                banner3.style.display = "flex";
+
+            }
+        })
+
+        prev2.addEventListener("click", () => {
+            if (banner3.style.display == "flex") {
+                prev2.addEventListener("click", () => {
+                    banner3.style.display = "none";
+                    banner1.style.display = "flex";
+                })
+            } else {
+                banner2.style.display = "none";
+                banner1.style.display = "flex";
+
+            }
+        })
+        const parentDiv = document.querySelectorAll(".parentDiv");
+        const head = document.querySelectorAll(".head");
+
+        head.forEach((head) => {
+            head.addEventListener("click", () => {
+                const parentElement = head.parentElement;
+                console.log("parentElement", parentElement);
+
+                parentDiv.forEach((answer) => {
+
+                    if (answer !== parentElement) {
+                        answer.classList.add("active")
+                    } else {
+                        answer.classList.toggle("active")
+                    }
+                })
+            })
+        })
+
+
+
+
+    </script>
+</body>
+
+</html>
