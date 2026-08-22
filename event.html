@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h1>JavaScript Events</h1>
+    <h2>The onclick Attribute</h2>
+
+
+
+    <p id="demo">NUM1 = 12 , NUM2 = 2</p>
+    <!-- <input type="text" id="demo2"> -->
+
+    <button id="sum">SUM</button>
+    <button id="sub">SUB</button>
+    <button id="mul">MUL</button>
+    <button id="div">DIV</button>
+
+    <input id="inp" placeholder="Type here" />
+    <button id="sbbtn">Click</button>
+    <br>
+    <br>
+    <button id="modebtn">dark mode</button>
+
+    <p id="text">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <button id="visibility">visible</button>
+    <br>
+    <br>
+    <br>
+    <input type="text" id="inpt" placeholder="Enter items" />
+    <button id="todobtn">Add</button>
+    <ul id="ul"> </ul>
+    <!-- <img id="image" src = "\border.png"/> -->
+    <script>
+        const inpt = document.getElementById("inpt");
+        const btn = document.getElementById("todobtn");
+        const list = document.getElementById("ul");
+
+        btn.addEventListener('click', () => {
+            const textItem = inpt.value;
+            const newItem = document.createElement("li");
+            newItem.textContent = textItem;
+            list.appendChild(newItem);
+            inpt.value = '';
+        });
+
+
+
+
+        // const modebtn = document.getElementById("modebtn");
+
+        // modebtn.addEventListener("click", () => {
+        // console.log("dark mode");
+        //     document.body.style.color = "white";
+        //     document.body.style.backgroundColor = "black";
+        // });
+        // modebtn.addEventListener("dblclick",()=>{
+        //     console.log("light mode");
+        //     document.body.style.color = "black";
+        //     document.body.style.backgroundColor = "white";  
+        // });
+
+        // const btn = document.getElementById('visibility');
+        // const text = document.getElementById('text');
+
+        // btn.addEventListener("click",()=>{
+        //     console.log("hidden");
+        //     text.style.display = "none";
+        // })
+        // btn.addEventListener("dblclick",()=>{
+        //     console.log("visible");
+        //     text.style.display = "block";
+        // })
+        // const num1 = 12;
+        // const num2 = 2;
+        // const sum = document.getElementById('sum');
+        // const sub = document.getElementById('sub');
+        // const val = document.getElementById('demo');
+
+        // sum.addEventListener('click', function () {
+        //     val.innerHTML = num1 + num2;
+        // })
+        // sub.addEventListener('click', function () {
+        //     val.innerHTML = num1 - num2;
+        // })
+        // mul.addEventListener('click', function () {
+        //     val.innerHTML = num1 * num2;
+        // })
+        // div.addEventListener('click', function () {
+        //     val.innerHTML = num1 / num2;
+        // })
+        // const inp = document.getElementById('inp');
+        // inp.addEventListener("input",(e)=> {
+        //     console.log(e.target.value)
+        // })
+
+
+        // const inp = document.getElementById('inp');
+        // const div = document.getElementById('div');
+        // const mul = document.getElementById('mul');
+        // const submitbtn = document.getElementById('sbbtn');
+
+        // let count = 0;
+        // submitbtn.addEventListener("click",()=>{
+        //     count++;
+        //     if(count == 1){
+        //         console.log('first click')
+        //         div.innerHTML= "Hello"
+        //     }
+        //     else if(count == 2){
+        //         console.log('second click')
+        //         div.innerHTML="good bye"
+        //     }
+        //     else{
+        //         console.log('more than two clicks');
+        //         div.remove();
+        //     }
+        // } )
+
+
+
+        // const val = document.getElementById('demo');
+        // const btn = document.getElementById('btn');
+        // btn.addEventListener('click', function (e) {
+        //     // alert("hello")
+        //     console.log("tagname",e.target.tagName);
+        //     // document.write("this is an example")
+        // });
+
+        // btn.addEventListener('dblclick', function () {
+        // alert("EXAMPLE")
+        // console.log("hi")
+        // document.write("this is an example")
+        // });
+
+        // btn.addEventListener('mouseover', function () {
+        //     document.getElementById("demo").innerHTML = "mouseover";
+        // })
+
+        // btn.addEventListener('mouseout', function () {
+        //     document.getElementById("demo").innerHTML = "mouseout"
+        // })
+        // btn.addEventListener('mousedown', function () {
+        //     document.getElementById("demo").innerHTML = "mousedown"
+        // })
+        // btn.addEventListener('mouseup', function () {
+        //     document.getElementById("demo").innerHTML = "mouseup"
+        // })
+        // document.addEventListener('wheel',function(){
+        //     document.getElementById("demo").innerHTML = "you scrolled the page"
+        // })
+        // const inp = document.getElementById('demo2');
+        // inp.addEventListener("keypress", function(event){
+        //     document.getElementById("demo").innerHTML = "you pressed - "+ event.key
+        // })
+
+        // let num = 0;
+        // function count(e) {
+        //     console.log("count", num++);
+        //     console.log("e", e.target.tagName);
+        //     val.innerHTML = `<h1>${num}</h1>`;
+
+        // }
+
+
+        // function displayDate() {
+        //   document.getElementById("demo").innerHTML = Date();
+        //   console.log("hello");
+        // }
+        // document.addEventListener("DOMContentLoaded", function () {
+        //     document.getElementById("text").innerHTML = "html is loaded";
+        // })
+        
+
+        // const img = document.getElementById("image");
+        // img.addEventListener("load", function(){
+        //     document.getElementById("text").innerHTML = "image loaded"
+        // })
+        
+    </script>
+
+</body>
+
+</html>

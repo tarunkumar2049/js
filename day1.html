@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="example.js"></script>
+</head>
+
+<body>
+
+    <h1 class="heading" id="head"> This is an example 0 <span>sapn data</span></h1>
+    <h1 class="heading" id="head2"> This is an example 1</h1>
+    <h1 class="heading" id="head3"> This is an example 2</h1>
+    <h1 class="heading" id="head4"> This is an example 2</h1>
+
+    <script>
+        let char = document.getElementsByTagName("h1");
+        // console.log(char[0].innerText);
+        let char2 = document.getElementById("head");
+        // console.log(char2.innerHTML);
+        let char3 = document.getElementsByClassName("heading");
+        // console.log(char3);
+        let char4 = document.querySelector("#head2");
+        // console.log(char4);
+        let char5 = document.querySelector(".heading");
+        // console.log(char5.innerText);
+        let char6 = document.querySelectorAll(".heading")
+        // console.log(char6)
+
+        char4.innerText = "new heading";
+        // console.log(char4);
+        char2.innerHTML = "inner HTML new heading";
+        document.getElementById("head3").innerText = "Example1";
+
+        let variable = document.getElementsByClassName("heading");
+        // console.log(variable.head.innerHTML="qwerty")
+        // console.log(variable)
+        // console.log(variable[2].innerText = "adfghk3")
+        // console.log(variable[3].innerText = "adfghk4")
+    </script>
+</body>
+
+</html>
