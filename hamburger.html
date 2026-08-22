@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <nav class="flex justify-between  h-24 items-center">
+        <div>
+            <img src="logo2.avif" class="h-24" />
+        </div>
+        <div class="mr-16 lg:hidden hover:text-orange-500 ">
+            <i id="menu-btn" class="fa-solid fa-bars hover:scale-150"></i>
+        </div>
+        <div class="flex gap-8 items-center mr-16 lg:flex hidden">
+            <a href="#">ABOUT</a>
+            <a href="#">WORK</a>
+            <a href="#">SERVICES</a>
+            <a href="#">CONTACT</a>
+            <button class="bg-orange-500 px-4 py-2 rounded-3xl">Login</button>
+        </div>
+    </nav>
+    <div id="menu" class="absolute top-0 left-0 z-50 h-full w-full bg-gray-300 flex flex-col gap-8 p-16 hidden ">
+        <i id="menu-cross" class="fa-solid fa-xmark hidden ml-[95%] p-0 hover:scale-150 hover:text-orange-500"></i>
+
+        <a href="#">ABOUT ></a>
+        <a href="#">WORK ></a>
+        <a href="#">SERVICES ></a>
+        <a href="#">CONTACT ></a>
+        <button class="bg-orange-500 px-4 py-2 rounded-3xl w-1/3">Login</button>
+    </div>
+    <!-- <div>
+        <table class="flex flex-col gap-4">
+            <thead>
+                <tr>
+                    <th class="px-16">S.No</th>
+                    <th class="px-16">Name</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="px-16">1.</td>
+                    <td class="px-16">Tarun</td>
+                    <td><button class="dlt text-red-600">Delete</button></td>
+                </tr>
+                <tr>
+                    <td class="px-16">2.</td>
+                    <td class="px-16">Aman</td>
+                    <td><button class="dlt text-red-600">Delete</button></td>
+                </tr>
+                <tr>
+                    <td class="px-16">3.</td>
+                    <td class="px-16">Arun</td>
+                    <td><button class="dlt text-red-600">Delete</button></td>
+                </tr>
+                <tr>
+                    <td class="px-16">4.</td>
+                    <td class="px-16">Raj</td>
+                    <td><button class="dlt text-red-600">Delete</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </div> -->
+    <!-- <div id="pop-up" class="flex h-full w-full z-10 absolute top-0 bg-gray-500/50 items-center justify-center hidden">
+        <div class="flex flex-col w-1/3 h-24 border-2 border-gray-200 bg-white rounded-xl items-center justify-center">
+            <label>Do you want to remove this?</label>
+            <button id="dlt2" class="px-4 py-2 bg-orange-500 rounded-3xl">Delete</button>
+        </div>
+    </div> -->
+    <div id="pop-up2"
+        class="flex absolute top-2 right-2 items-center justify-center bg-white border-2 text-red-500 z-50 p-8 rounded-xl hidden">
+        <p>Data is Deleted</p>
+    </div>
+    <!-- <span>
+        <button id="btn1" class="bg-gray-200 p-2">Data_1</button>
+        <button id="btn2" class="bg-gray-200 p-2">Data_2</button>
+    </span>
+    <div id="para1" class="m-2 text-amber-600 border-2 border-gray-500">
+        <p class="p-2">
+            We specialize in residential, commercial, and luxury properties, offering a wide range of options to
+            suit every buyer's needs and preferences. We connect you with trusted lenders offering competitive
+            mortgage options and financial advice. We arrange private showings for you to visit and evaluate properties
+            before making a
+            decision. Properties range across different price points, catering to various budgets and investment
+            goals
+        </p>
+    </div>
+    <div id="para2" class="m-2 text-amber-600 border-2 border-gray-500 hidden">
+        <p class="p-2">
+            A good property investment depends on factors such as location, property condition, market trends,
+            rental potential, and future development. We help you evaluate these factors, compare similar
+            properties, and understand potential returns so you can make a confident investment decision. goals.
+        </p>
+    </div> -->
+
+    <span>
+        <label>
+            Enter here :
+        </label>
+        <input id="input" class="border-2 border-gray-500" type="text" placeholder="Enter your data" />
+        <button id="btn3" class="text-green-600 rounded-3xl px-2 border-2 border-gray-700 hover:bg-green-400 hover:text-white">ADD</button>
+        <button id="btn4" class="text-red-600 rounded-3xl px-2 border-2 border-gray-700 hover:bg-green-400 hover:text-white">DELETE</button>
+    </span>
+    <div id="data" class="px-4"></div>
+    <div id="pop-up" class="flex h-full w-full z-10 absolute top-0 bg-gray-500/50 items-center justify-center hidden">
+        <div class="flex flex-col w-1/3 h-24 border-2 border-gray-200 bg-white rounded-xl items-center justify-center">
+            <label>Do you want to remove this?</label>
+            <button id="dlt2" class="px-4 py-2 bg-orange-500 rounded-3xl">Delete</button>
+        </div>
+    </div>
+
+
+
+    <script>
+        // const menubtn = document.getElementById('menu-btn');
+        // const menu = document.getElementById('menu');
+        // const menucross = document.getElementById('menu-cross');
+
+
+
+        // menubtn.addEventListener("click", () => {
+        //     menubtn.style.display = "none";
+        //     menucross.style.display = "block";
+        //     menu.style.display = "flex";
+        // })
+        // menucross.addEventListener("click", () => {
+        //     menu.style.display = "none";
+        //     menubtn.style.display = "block";
+        //     menucross.style.display = "none";
+        // })
+
+        // const dlt = document.querySelectorAll('.dlt');
+        // const dlt2 = document.getElementById('dlt2');
+        // const pop = document.getElementById('pop-up')
+        // const pop2 = document.getElementById('pop-up2')
+
+        // dlt.forEach((button) => {
+        //     button.addEventListener('click', (e) => {
+        //         const clickedButton = e.target;
+        //         pop.style.display = "flex";
+
+        //     });
+        // });
+
+        // dlt2.addEventListener("click", () => {
+        //     pop.style.display = "none";
+        //     pop2.style.display = "flex"
+        //     setTimeout(() => {
+        //         pop2.style.display = "none"
+        //     }, 3000);
+        // })
+
+        // const btn1 = document.getElementById('btn1');
+        // const btn2 = document.getElementById('btn2');
+        // const para1 = document.getElementById('para1');
+        // const para2 = document.getElementById('para2');
+
+        // btn1.addEventListener("click", () => {
+        //     para1.style.display = "block";
+        //     para2.style.display = "none"
+        // })
+        // btn2.addEventListener("click", () => {
+        //     para2.style.display = "block"
+        //     para1.style.display = "none"
+        // })
+
+
+        const arrData = JSON.parse(localStorage.getItem("data"));
+        const input = document.getElementById('input');
+        const add = document.getElementById('btn3');
+        const deletee = document.getElementById('btn4');
+
+        function renderData() {
+            const arrData = JSON.parse(localStorage.getItem("data"));
+            const htmlString = arrData.map((item) => {
+                return `<span key="${item.id}" class="block">${item.title} <button onclick="deleted(${item.id})">del </button></span>`;
+            }).join('');
+            document.getElementById('data').innerHTML = htmlString;
+        }
+        renderData();
+
+        function create() {
+            add.addEventListener("click", () => {
+                const title = input.value;
+                const time = Date.now();
+                arrData.push({ id: time, title: title });
+                localStorage.setItem("data", JSON.stringify(arrData));
+                renderData()
+                input.value = "";
+            })
+        }
+
+
+        function deleted(id) {
+            const newData = arrData.filter((item) => item.id !== id)
+            console.log("newdata", newData);
+            localStorage.setItem("data", JSON.stringify(newData));
+            renderData();
+        }
+
+        create();
+
+        // input.addEventListener("keydown", (event) => {
+        //     if (event.key === "Enter") {
+        //         arrData.push(input.value);
+        //         localStorage.setItem("data", JSON.stringify(arrData))
+        //         renderData()
+        //         input.value = "";
+
+        //     }
+        // })
+
+    </script>
+</body>
+
+</html>

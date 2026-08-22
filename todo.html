@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <div class="flex bg-gray-200 h-screen justify-center items-center">
+        <div class="flex flex-col items-center w-96">
+            <span class="flex text-6xl my-6">To Do List</span>
+            <span class="mb-4 flex w-full">
+
+                <input id="input" class="px-8 rounded-xl w-full py-1 -mr-20 placeholder-gray-600 focus:outline-none"
+                    type="text" placeholder="Add a Task" />
+                <button id="btn3"
+                    class="text-green-600 my-1 rounded-xl px-2 hover:bg-green-600 hover:text-white ml-6">ADD</button>
+                <button id="btn4"
+                    class="text-green-600 my-1 rounded-xl px-2 hover:bg-green-600 hover:text-white hidden">UPDATE</button>
+            </span>
+            <div id="data" class="px-4"></div>
+
+            <div id="pop-up"
+                class="flex h-full w-full z-10 absolute top-0 bg-gray-500/50 items-center justify-center hidden">
+                <div
+                    class="flex flex-col w-1/3 h-24 border-2 border-gray-200 bg-white rounded-xl items-center justify-center">
+                    <label>Do you want to remove this?</label>
+                    <button id="dlt2" class="px-4 py-2 bg-orange-500 rounded-3xl">Delete</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script>
+        const arrData = JSON.parse(localStorage.getItem("data")) || [];
+        const save = (newData) => localStorage.setItem("data", JSON.stringify(newData));
+
+        const input = document.getElementById('input');
+        const add = document.getElementById('btn3');
+        const update = document.getElementById('btn4');
+        let userId = null;
+        console.log(userId);
+
+        function renderData() {
+            const htmlString = arrData.map((item) => {
+                return `<div key="${item.id}" class="flex border-2 border-gray-400 rounded-3xl gap-1 w-full px-4 py-1 m-1 justify-between items-center flex-wrap">
+                    <span class="flex w-full justify-center">${item.title}</span> 
+                    <button class="text-sm text-red-600 hover:bg-red-600 hover:text-white rounded-md px-1 mb-2" onclick="deleted(${item.id})"><i class="fa-solid fa-trash"></i> Delete </button> 
+                    <button class="text-sm text-green-600 hover:bg-green-600 hover:text-white rounded-md px-1 mb-2" onclick="edit(${item.id})"><i class="fa-solid fa-pen-to-square"></i> Edit </button>
+                    </div>`;
+            }).join('');
+            document.getElementById('data').innerHTML = htmlString;
+        }
+        renderData();
+
+        function create() {
+            add.addEventListener("click", () => {
+                if (input.value === "") {
+                    console.log("object");
+                } else {
+                    const title = input.value;
+                    const time = Date.now();
+                    arrData.push({ id: time, title: title });
+                    localStorage.setItem("data", JSON.stringify(arrData));
+                    renderData()
+                    input.value = "";
+                }
+            })
+        }
+
+        update.addEventListener("click", () => {
+            console.log("useriii", userId);
+            if (userId) {
+                let task = arrData.find((item) => item.id === userId)
+                const title = input.value;
+                if (task) {
+                    task.title = title;
+                    save(arrData);
+                    renderData();
+                    userId = null;
+                    input.value = "";
+                    addEventListener("click", () => {
+                        add.style.display = "block"
+                        update.style.display = "none"
+                    })
+                }
+
+            }
+
+        })
+
+        function deleted(id) {
+            const newData = arrData.filter((item) => item.id !== id)
+            save(newData)
+            renderData();
+            location.reload();
+        }
+        function edit(id) {
+            const newData = arrData.filter((item) => item.id == id)
+            input.value = newData[0].title;
+            userId = id;
+            add.classList.add("hidden");
+            update.classList.remove("hidden");
+        }
+        create();
+    </script>
+</body>
+
+</html>
