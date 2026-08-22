@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form id="form">
+        <label>First Name : </label>
+        <input id="fname" name="fname" type="text" placeholder="Enter First Name" required>
+        <br>
+        <br>
+
+        <label>Last Name : </label>
+        <input id="lname" type="text" placeholder="Enter Last Name" required>
+        <br>
+        <br>
+
+        <label>City : </label>
+        <select id="city">
+            <option value="">Select a City</option>
+            <option value="Delhi">Delhi</option>
+            <option value="Haryana">Haryana</option>
+            <option value="Punjab">Punjab</option>
+            <option value="UttarPradesh">UttarPradesh</option>
+        </select>
+        <br>
+        <br>
+
+        <label>Age : </label>
+        <input id="age" type="number" placeholder="Enter your age" required>
+        <br>
+        <br>
+        <button id="btn" type="submit">SUBMIT</button>
+        <button id="reset" type="reset">RESET</button>
+    </form>
+
+    <a href="day1.html" target="_blank"> Day 1</a>
+    <script>
+        const form = document.getElementById('form');
+        form.addEventListener("submit", (event) => {
+            event.preventDefault();
+        })
+        const fname = document.getElementById('fname');
+        const lname = document.getElementById('lname');
+        const city = document.getElementById('city');
+        const age = document.getElementById('age');
+
+        const btn = document.getElementById('btn');
+        const reset = document.getElementById('reset')
+
+        reset.addEventListener("click", () => {
+            localStorage.clear();
+            sessionStorage.clear();
+        })
+
+        btn.addEventListener("click", () => {
+            if (fname.value != "" && lname.value != "" && age.value != "" && city.value != "") {
+                // console.log("First Name : ", fname.value);
+                // console.log("Last Name : ", lname.value);
+                // console.log("City : ", city.value);
+                // console.log("Age", age.value);
+                localStorage.setItem("fname", fname.value);
+                localStorage.setItem("lname", lname.value);
+                localStorage.setItem("city", city.value);
+                localStorage.setItem("age", age.value);
+
+                sessionStorage.setItem("fname-session", fname.value);
+                sessionStorage.setItem("lname-session", lname.value);
+                sessionStorage.setItem("city-session", city.value);
+                sessionStorage.setItem("age-session", age.value);
+            } else {
+                console.log("Please enter all values")
+            }
+
+
+
+
+            console.log("First name : ", localStorage.getItem("fname"));
+            console.log("Last name : ", localStorage.getItem("lname"));
+            console.log("City : ", localStorage.getItem("city"));
+            console.log("Age : ", localStorage.getItem("age"));
+        })
+        
+
+    </script>
+</body>
+
+</html>

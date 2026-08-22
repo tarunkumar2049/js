@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter</title>
+</head>
+
+<body>
+    <h1 id="num" style="text-align: center;">0</h1>
+    <div>
+        <button id="dec">Decrease</button>
+        <button type="reset" id="reset">Reset</button>
+        <button id="inc">Increase</button>
+    </div>
+    <script>
+        const dec = document.getElementById('dec');
+        const inc = document.getElementById('inc');
+        const reset = document.getElementById('reset');
+        const num = document.getElementById('num');
+
+        dec.addEventListener("click", () => {
+            num.innerHTML = num.innerText - 1;
+            num.style.transform = "scale(1.5)";
+            setTimeout(() => {
+                num.style.transform = "scale(1.3)"
+
+            }, 200);
+
+            if (num.innerText > 0) {
+                num.style.color = "green";
+            } else if (num.innerText < 0) {
+                num.style.color = "red";
+            } else {
+                num.style.color = "black";
+            }
+        })
+
+        inc.addEventListener("click", () => {
+            num.innerHTML = parseInt(num.innerText) + parseInt(1);
+            num.style.transform = "scale(1.5)";
+            setTimeout(() => {
+                num.style.transform = "scale(1.3)"
+
+            }, 200);
+
+
+            if (num.innerText > 0) {
+                num.style.color = "green";
+            } else if (num.innerText < 0) {
+                num.style.color = "red";
+            } else {
+                num.style.color = "black";
+            }
+            localStorage.setItem("value", num.innerText);
+            sessionStorage.setItem("svalue", num.innerText);
+            console.log("get",localStorage.getItem("value"));
+            console.log("sget",sessionStorage.getItem("svalue"));
+
+        })
+
+        reset.addEventListener("click", () => {
+            num.innerHTML = 0;
+            num.style.transform = "scale(1.5)";
+            setTimeout(() => {
+                num.style.transform = "scale(1.3)"
+
+            }, 200);
+
+
+            if (num.innerText > 0) {
+                num.style.color = "green";
+            } else if (num.innerText < 0) {
+                num.style.color = "red";
+            } else {
+                num.style.color = "black";
+            }
+
+            localStorage.clear("value")
+            ses.clear("value")
+        })
+    </script>
+</body>
+
+</html>
